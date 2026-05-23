@@ -1,0 +1,444 @@
+/* Mission Screen Styles */
+.mission-screen {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+.mission-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  border-bottom: 2px solid var(--civ-color, #c084fc);
+}
+
+.btn-back {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #e2e8f0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+.btn-back svg {
+  width: 24px;
+  height: 24px;
+}
+
+.mission-tag,
+.mission-header h2 {
+  color: #f8fafc;
+  font-size: 1rem;
+}
+
+.header-spacer {
+  width: 44px;
+}
+
+/* Mission Progress */
+.mission-progress {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.mission-progress span {
+  color: #94a3b8;
+  font-size: 0.8rem;
+}
+
+.progress-dots {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.progress-dots .dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.progress-dots .dot.active {
+  background: var(--civ-color, #c084fc);
+}
+
+/* Collected Count */
+.collected-count {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #fbbf24;
+  font-size: 0.9rem;
+}
+
+.collected-count svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Mission Content */
+.mission-content {
+  flex: 1;
+  padding: 1.5rem;
+  max-width: 600px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Briefing Card */
+.briefing-card {
+  background: linear-gradient(135deg, rgba(30, 30, 46, 0.95) 0%, rgba(45, 45, 68, 0.95) 100%);
+  border: 2px solid rgba(139, 92, 246, 0.3);
+  border-radius: 20px;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.briefing-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.briefing-card h1 {
+  color: #f8fafc;
+  margin: 0 0 0.75rem 0;
+  font-size: 1.5rem;
+}
+
+.briefing-description {
+  color: #e2e8f0;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+/* Briefing Details */
+.briefing-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+}
+
+.detail-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #7c3aed 0%, #8b5cf6 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.detail-icon svg {
+  width: 24px;
+  height: 24px;
+  color: white;
+}
+
+.detail-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.detail-label {
+  color: #94a3b8;
+  font-size: 0.8rem;
+}
+
+.detail-value {
+  color: #f8fafc;
+  font-weight: 500;
+}
+
+/* Learning Goal */
+.learning-goal {
+  background: rgba(139, 92, 246, 0.1);
+  border: 1px solid rgba(139, 92, 246, 0.3);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.learning-goal h3 {
+  color: #c084fc;
+  margin: 0 0 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+.learning-goal p {
+  color: #e2e8f0;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Mission Time */
+.mission-time {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+.mission-time svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Start Mission Button */
+.btn-start-mission {
+  width: 100%;
+  padding: 1.25rem;
+  background: linear-gradient(135deg, #7c3aed 0%, #8b5cf6 100%);
+  border: none;
+  border-radius: 16px;
+  color: white;
+  font-size: 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(139, 92, 246, 0.4);
+}
+
+.btn-start-mission:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(139, 92, 246, 0.5);
+}
+
+.btn-start-mission svg {
+  width: 28px;
+  height: 28px;
+}
+
+/* Exploration Screen */
+.exploration-content {
+  flex: 1;
+  padding: 1rem 1.5rem;
+}
+
+.scene-container {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+  border: 3px solid var(--civ-color, #c084fc);
+  margin-bottom: 1rem;
+}
+
+.exploration-scene {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.tap-object {
+  transition: transform 0.2s ease;
+}
+
+.tap-object:hover {
+  transform: scale(1.1);
+}
+
+.exploration-hint {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: #94a3b8;
+  font-size: 0.9rem;
+  padding: 0.75rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+}
+
+.exploration-hint svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Exploration Footer */
+.exploration-footer {
+  padding: 1rem 1.5rem 1.5rem;
+}
+
+.btn-continue {
+  width: 100%;
+  padding: 1.25rem;
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  border: none;
+  border-radius: 16px;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  transition: all 0.3s ease;
+}
+
+.btn-continue:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(34, 197, 94, 0.4);
+}
+
+.btn-continue svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Fact Modal */
+.fact-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 1rem;
+}
+
+.fact-modal {
+  background: linear-gradient(135deg, #1e1e2e 0%, #2d2d44 100%);
+  border: 2px solid #c084fc;
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  position: relative;
+}
+
+.btn-close-modal {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #e2e8f0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.btn-close-modal:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.btn-close-modal svg {
+  width: 18px;
+  height: 18px;
+}
+
+.fact-modal h3 {
+  color: #f8fafc;
+  margin: 0 0 1rem 0;
+  font-size: 1.25rem;
+}
+
+.fact-modal p {
+  color: #e2e8f0;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.fact-collected {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  color: #22c55e;
+  font-weight: 600;
+}
+
+.fact-collected svg {
+  width: 24px;
+  height: 24px;
+}
+
+/* Error Message */
+.error-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  gap: 1rem;
+  padding: 2rem;
+}
+
+.error-message h2 {
+  color: #f8fafc;
+}
+
+.error-message button {
+  padding: 1rem 2rem;
+  background: #c084fc;
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .briefing-card {
+    padding: 1.5rem;
+  }
+
+  .briefing-card h1 {
+    font-size: 1.25rem;
+  }
+
+  .detail-item {
+    padding: 0.75rem;
+  }
+}
